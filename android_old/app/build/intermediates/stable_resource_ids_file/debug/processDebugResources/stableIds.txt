@@ -1,0 +1,4 @@
+com.example.verimy:style/LaunchTheme = 0x7f030000
+com.example.verimy:style/NormalTheme = 0x7f030001
+com.example.verimy:mipmap/ic_launcher = 0x7f020000
+com.example.verimy:drawable/launch_background = 0x7f010000

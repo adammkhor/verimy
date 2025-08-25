@@ -1,0 +1,1 @@
+H:\verimy\android\app\src\main\kotlin\com\example\verimy\MainActivity.kt
